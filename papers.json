@@ -1,0 +1,100 @@
+[
+  {
+    "id": "peng2026saes",
+    "title": "Secondary-Inductance Target for Loss-Oriented Coupler Selection in Single-Side Compensated Wireless Power Transfer",
+    "authors": "Yuchong Peng, Zihao Xin, Hua Zhang",
+    "short": "SAES",
+    "venue": "IEEE/CCAE Symposium on Advanced Electrification Systems (SAES)",
+    "pages": "1–6",
+    "doi": "10.1109/SAES71201.2026.11767120",
+    "topic": "wireless"
+  },
+  {
+    "id": "wu2026tpel",
+    "title": "A 4.21-kW Ultrathin 1.2-mm Stackable Capacitive Coupler for High-Efficiency MHz Capacitive Power Transfer",
+    "authors": "Yue Wu, Haonan Song, Yuchong Peng, Yucheng Shen, Fei Lu, Hua Zhang",
+    "short": "TPEL",
+    "venue": "IEEE Transactions on Power Electronics",
+    "pages": "14278–14289",
+    "doi": "10.1109/TPEL.2026.3673911",
+    "topic": "wireless",
+    "pdf": "https://www.researchgate.net/publication/402128683_A_421-kW_Ultrathin_12-mm_Stackable_Capacitive_Coupler_for_High-Efficiency_MHz_Capacitive_Power_Transfer/fulltext/6a557f4851f42235f59de253/A-421-kW-Ultrathin-12-mm-Stackable-Capacitive-Coupler-for-High-Efficiency-MHz-Capacitive-Power-Transfer.pdf?origin=scientificContributions",
+    "volume": "41",
+    "issue": "8"
+  },
+  {
+    "id": "peng2026itec",
+    "title": "A 3-kW 400-to-48-V LLC Converter with High-Q Integrated Litz Planar Transformer for 48-V Power Architectures",
+    "authors": "Yuchong Peng, Zihao Xin, Thierry Ahishakiye, Hua Zhang",
+    "short": "ITEC+EATS",
+    "venue": "IEEE Transportation Electrification Conference & Expo & Electric Aircraft Technologies Symposium (ITEC+EATS)",
+    "pages": "1–6",
+    "doi": "10.1109/ITECEATS66641.2026.11592990",
+    "topic": "llc"
+  },
+  {
+    "id": "xin2026itec",
+    "title": "A Three-Phase AC Voltage Step-Up Interface for High-Power Wireless Power Transfer Testing",
+    "authors": "Zihao Xin, Yuchong Peng, Thierry Ahishakiye, Hua Zhang",
+    "short": "ITEC+EATS",
+    "venue": "IEEE Transportation Electrification Conference & Expo & Electric Aircraft Technologies Symposium (ITEC+EATS)",
+    "pages": "1–6",
+    "doi": "10.1109/ITECEATS66641.2026.11592937",
+    "topic": "wireless"
+  },
+  {
+    "id": "wu2026apec",
+    "title": "Higher Order Harmonics Suppression for GaN-Based High-Power Multilevel Inverter in Wireless Power Transfer Systems",
+    "authors": "Yue Wu, Haonan Song, Yucheng Shen, Yuchong Peng, Anthony Calabro, John Wolgemuth, Hua Zhang, Fei Lu",
+    "short": "APEC",
+    "venue": "IEEE Applied Power Electronics Conference and Exposition (APEC)",
+    "pages": "899–905",
+    "doi": "10.1109/APEC51134.2026.11516981",
+    "topic": "wireless"
+  },
+  {
+    "id": "peng2025wipda",
+    "title": "Planar Transformer Enabled 380V/48V LLC Converter for Data Center Applications Based on SiC Devices",
+    "authors": "Yuchong Peng, Zihao Xin, Hua Zhang",
+    "short": "WiPDA",
+    "venue": "IEEE 12th Workshop on Wide Bandgap Power Devices and Applications (WiPDA)",
+    "pages": "1–5",
+    "doi": "10.1109/WiPDA63755.2025.11303431",
+    "topic": "llc"
+  },
+  {
+    "id": "peng2025access",
+    "title": "Active Voltage Quadrupler Rectifier-Based Ultra-High Boost Ratio Multidirectional Energy Router in 800 V DC Microgrids",
+    "authors": "Yuchong Peng, Jiawei Liang, Haoyu Wang",
+    "short": "Access",
+    "venue": "IEEE Access",
+    "pages": "90129–90143",
+    "doi": "10.1109/ACCESS.2025.3572293",
+    "topic": "dc",
+    "pdf": "https://pearl.shanghaitech.edu.cn/pdf/pengyuchong2025access.pdf",
+    "volume": "13",
+    "project": "https://github.com/PengYuchong/Energy-Router-for-800V-DC-Microgrids-Design-Implementation-and-Validation"
+  },
+  {
+    "id": "peng2024apec",
+    "title": "An Active Voltage Quadrupler Rectifier Based Multidirectional Three-Port Converter in 800V Micro-Grids",
+    "authors": "Yuchong Peng, Bo Xue, Liang Wang, Haoyu Wang",
+    "short": "APEC",
+    "venue": "IEEE Applied Power Electronics Conference and Exposition (APEC)",
+    "pages": "1255–1260",
+    "doi": "10.1109/APEC48139.2024.10509176",
+    "topic": "dc",
+    "pdf": "https://pearl.shanghaitech.edu.cn/pdf/pengyuchong2024apec.pdf"
+  },
+  {
+    "id": "lu2023apec",
+    "title": "An Integrated Charging Equalizer Based on LLC Resonant DC-DC Converter for Series-Connected Battery String in Plug-in Hybrid Electric Vehicle",
+    "authors": "Yiqing Lu, Zhengqi Wei, Lizhou Liu, Haoyu Wang, Yilin Wang, Yuchong Peng",
+    "short": "APEC",
+    "venue": "IEEE Applied Power Electronics Conference and Exposition (APEC)",
+    "pages": "2968–2972",
+    "doi": "10.1109/APEC43580.2023.10131646",
+    "topic": "llc",
+    "pdf": "https://pearl.shanghaitech.edu.cn/pdf/luyq2023.pdf"
+  }
+]
